@@ -1,0 +1,1 @@
+Press M in town to save, load, export or import. SaveRepository.cs manages JSON files. UnitySaveJsonCodec.cs serializes SaveData.cs, and SaveManager.cs applies the loaded state. The NPC edition reads versions 1–4 and writes version 4. See NPC_GUIDE.md at the project root for the resident interactions.
